@@ -1,0 +1,45 @@
+Descripción del sistema (en palabras simples)
+--------------------------------------------
+Este es un sitio web estático para mostrar ropa (catálogo). Tiene páginas como inicio, productos, detalle de producto, sobre nosotros y contacto. Muestra fotos, tiene carruseles (sliders) y algunos efectos para que se vea moderno. Funciona bien en celular y computadora.
+
+¿Qué tecnologías usamos y para qué sirven?
+----------------------------------------
+- HTML y CSS: la estructura y los estilos del sitio. Están en `css/main.css` y `css/util.css`.
+- JavaScript y jQuery: dan interactividad (clics, efectos, filtros). jQuery está en `vendor/jquery/`.
+- Bootstrap: hace que el sitio sea responsive (se adapta a pantallas). `vendor/bootstrap/`.
+- Animate.css y Animsition: animaciones y transiciones entre páginas. `vendor/animate/`, `vendor/animsition/`.
+- Slick Slider: crea carruseles/slider de imágenes. `vendor/slick/` y su ajuste en `js/slick-custom.js`.
+- Lightbox2 y Magnific Popup: abren imágenes o contenido en una ventana emergente. `vendor/lightbox2/`, `vendor/MagnificPopup/`.
+- Isotope: organiza y filtra grillas de productos. `vendor/isotope/`.
+- Select2: mejora los selectores (combos). `vendor/select2/`.
+- Daterangepicker + Moment.js: selector de rango de fechas. `vendor/daterangepicker/`.
+- Parallax100: efecto parallax al hacer scroll. `vendor/parallax100/`.
+- Perfect Scrollbar: mejora la barra de desplazamiento. `vendor/perfect-scrollbar/`.
+- SweetAlert: alertas bonitas. `vendor/sweetalert/`.
+- jQuery UI: widgets y efectos extra. `vendor/jqueryui/`.
+- Iconos: Font Awesome, Linearicons, Iconic en `fonts/`.
+- Tipografías locales: Montserrat, Poppins y Playfair Display en `fonts/`.
+- Mapas (opcional): `js/map-custom.js` puede integrarse con Google Maps si se desea.
+
+Estructura del proyecto (qué hay en cada carpeta)
+-------------------------------------------------
+- Raíz
+  - `index.html`: página principal (inicio).
+  - `product.html`: lista de productos con filtros.
+  - `product-detail.html`: detalle de un producto.
+  - `about.html`: información de la tienda.
+  - `contact.html`: formulario y datos de contacto.
+  - `descripcion_proyecto.txt`: este documento.
+- `css/`
+  - `main.css`, `util.css`: estilos principales del sitio.
+- `js/`
+  - `main.js`: comportamientos generales (eventos, pequeños efectos).
+  - `slick-custom.js`: configuración del carrusel (Slick).
+  - `map-custom.js`: lógica para el mapa (si se usa).
+- `images/`: todas las imágenes del sitio (banners, productos, íconos, etc.).
+- `fonts/`: tipografías e iconos (Font Awesome, Linearicons, Iconic, Montserrat, Poppins, Playfair Display).
+- `vendor/`: librerías de terceros (Bootstrap, jQuery, Slick, Lightbox, Isotope, etc.).
+
+
+
+
